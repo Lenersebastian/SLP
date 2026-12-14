@@ -9,6 +9,7 @@ import {
   specializations,
   insurers,
   pricing,
+  prixi,
 } from './content';
 
 const NAV = [
@@ -201,6 +202,14 @@ function About() {
     <section id="o-lekarke" className="section">
       <div className="container">
         <Reveal className="about">
+          <img
+            className="about__photo"
+            src={`${process.env.PUBLIC_URL}/${doctor.photo}`}
+            alt={doctor.name}
+            width="480"
+            height="608"
+            loading="lazy"
+          />
           <h2>{doctor.name}</h2>
           <p className="about__role">{doctor.title}</p>
           {doctor.bio.map((p, i) => (
@@ -365,6 +374,15 @@ function Contact() {
               </div>
             </li>
           </ul>
+        </Reveal>
+        <Reveal className="card prixi">
+          <span className="prixi__icon">
+            <Icon name="clock" size={24} />
+          </span>
+          <div className="prixi__text">
+            <h3>{prixi.title}</h3>
+            <p>{prixi.text}</p>
+          </div>
         </Reveal>
       </div>
     </section>

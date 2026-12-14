@@ -2,6 +2,7 @@ export const doctor = {
   name: 'MUDr. Slávka Lenerová',
   title: 'Psychiatrička',
   company: 'SL Psychiatria s.r.o.',
+  photo: 'mudr-slavka-lenerova.jpg',
   bio: [
     'MUDr. Slávka Lenerová sa starostlivosti o duševné zdravie venuje od roku 1999, z toho 16 rokov v ambulantnej praxi. 7 rokov pracovala v Centre pre liečbu drogových závislostí v Bratislave a má 15 rokov skúseností s prácou súdneho znalca v odbore psychiatria. Lieči všetky typy psychiatrických porúch so zameraním na farmakoterapiu a poskytuje poradenstvo v riešení krízových životných situácií.',
   ],
@@ -77,3 +78,8 @@ export const insurers = [
   'Union zdravotná poisťovňa',
   'Dôvera zdravotná poisťovňa',
 ];
+
+export const prixi = {
+  title: 'Voláte mimo ordinačných hodín?',
+  text: 'Mimo ordinačných hodín vám na čísle +421 907 808 677 odpovie elektronická zdravotná sestra PriXi.',
+};
